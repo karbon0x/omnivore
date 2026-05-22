@@ -45,7 +45,7 @@
     "analytics-node": "^6.0.0",
     "apollo-datasource": "^3.3.1",
     "apollo-server-express": "^3.6.3",
-    "axios": "^0.27.2",
+    "axios": "^1.16.1",
     "bcryptjs": "^2.4.3",
     "cookie": "^0.5.0",
     "cookie-parser": "^1.4.5",
@@ -93,7 +93,7 @@
     "typeorm-naming-strategies": "^4.1.0",
     "underscore": "^1.13.6",
     "urlsafe-base64": "^1.0.0",
-    "uuid": "^8.3.1",
+    "uuid": "^14.0.0",
     "voca": "^1.4.0",
     "winston": "^3.3.3",
     "word-counting": "^1.1.4"
