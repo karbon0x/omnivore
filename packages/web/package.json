@@ -41,7 +41,7 @@
     "graphql-request": "^3.6.1",
     "kbar": "^0.1.0-beta.35",
     "loadjs": "^4.3.0-rc1",
-    "markdown-it": "^13.0.1",
+    "markdown-it": "^14.2.0",
     "match-sorter": "^6.3.1",
     "nanoid": "^3.1.29",
     "next": "^13.5.6",
